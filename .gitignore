@@ -1,0 +1,12 @@
+# Generated reports — don't commit these, they contain domain/user info
+reports/*.html
+reports/*.csv
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor
+.vscode/
+*.code-workspace
